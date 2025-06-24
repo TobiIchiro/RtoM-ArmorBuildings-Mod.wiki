@@ -1,5 +1,5 @@
-* [Wiki Index]()
-* [Roadmap]()
+* [Wiki Index](https://github.com/TobiIchiro/RtoM-Armor-Buildings-Mod/wiki)
+* [Roadmap](https://github.com/TobiIchiro/RtoM-Armor-Buildings-Mod/wiki/Roadmap)
 * [General Guide]()
     * [Installation Guide]()
 * [Armor Recipes Documentation]()
