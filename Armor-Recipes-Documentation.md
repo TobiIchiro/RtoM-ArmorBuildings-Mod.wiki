@@ -3,7 +3,7 @@
 ### Recipes
 | Armor name | Recipe |
 | --- | --- |
-| <img src="Icons/Armor/T_UI_Icon_Armor_LordOfMoria_Boots.png" width="64"> Rohan Helmet | x2 Shanôr Ingot<br/>x1 Leather |
+| Rohan Helmet | x2 Shanôr Ingot<br/>x1 Leather |
 | Rohan Gauntlets | x3 Shanôr Ingot<br/>x1 Leather<br/>x2 Numenorean Cloth |
 | Rohan Armor | x4 Shanôr Ingot<br/>x4 Leather<br/>x3 Numenorean Cloth |
 | Rohan Boots | x2 Shanôr Ingot<br/>x2 Leather<br/>x4 Numenorean Cloth |
@@ -37,12 +37,12 @@ To be able to craft Skinbark Orc Hunter Armor set you must discover `Rukhus Skul
 Orc Hunter Armor Armor Set armor set can be crafted in `Great Nogrod Forge`
 ## Lord of Moria Armor Set
 ### Recipes
-| Armor name | Recipe |
-| --- | --- |
+| | Armor name | Recipe |
+| --- | --- | --- |
 | Lord's Coronet | x2 Mitrhill Ingot<br/>x1 Gold Ingot<br/>x2 Star-metal Ingot<br/>x3 Sapphire<br/>x1 Fine Leather |
 | Lord's Gloves | x4 Mitrhill Ingot<br/>x2 Gold Ingot<br/>x4 Star-metal Ingot<br/>x2 Sapphire<br/>x4 Fine Leather |
 | Lord's Armor | x5 Mitrhill Ingot<br/>x3 Gold Ingot<br/>x6 Star-metal Ingot<br/>x4 Sapphire<br/>x3 Fine Leather<br/>x4 Fine Cloth |
-| Lord's Boots | x3 Mitrhill Ingot<br/>x4 Gold Ingot<br/>x8 Star-metal Ingot<br/>x1 Sapphire<br/>x3 Fine Leather<br/>x3 Fine Cloth |
+| <img src="Icons/Armor/T_UI_Icon_Armor_LordOfMoria_Boots.png" width="64"> | Lord's Boots | x3 Mitrhill Ingot<br/>x4 Gold Ingot<br/>x8 Star-metal Ingot<br/>x1 Sapphire<br/>x3 Fine Leather<br/>x3 Fine Cloth |
 ### Unlocking Requirements
 To be able to craft Lord of Moria Armor set you must discover `Mithril Helmet`, `Mithril Gloves`, `Mithril Armor`, `Mithril Slippers`
 ### Crafting Station
