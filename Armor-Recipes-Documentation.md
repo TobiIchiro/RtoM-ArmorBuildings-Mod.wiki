@@ -40,7 +40,7 @@ Orc Hunter Armor Armor Set armor set can be crafted in `Great Nogrod Forge`
 | Icon | Armor name | Recipe |
 | :---:| :---:| :---|
 | <img src="Icons/Armor/T_UI_Icon_Armor_LordOfMoria_Helmet.png" width="32"> | Lord's Coronet | x2 Mitrhill Ingot<br/>x1 Gold Ingot<br/>x2 Star-metal Ingot<br/>x3 Sapphire<br/>x1 Fine Leather |
-| <img src="Icons/Armor/T_UI_Icon_Armor_LordOfMoria_Gloves.png" width="32"> | Lord's Gloves | x4 Mitrhill Ingot<br/>x2 Gold Ingot<br/>x4 Star-metal Ingot<br/>x2 Sapphire<br/>x4 Fine Leather |
+| <img src="Icons/Armor/T_UI_Icon_Armor_LordOfMoria_Gloves.png" height="32"> | Lord's Gloves | x4 Mitrhill Ingot<br/>x2 Gold Ingot<br/>x4 Star-metal Ingot<br/>x2 Sapphire<br/>x4 Fine Leather |
 | <img src="Icons/Armor/T_UI_Icon_Armor_LordOfMoria_Torso.png" width="32"> | Lord's Armor | x5 Mitrhill Ingot<br/>x3 Gold Ingot<br/>x6 Star-metal Ingot<br/>x4 Sapphire<br/>x3 Fine Leather<br/>x4 Fine Cloth |
 | <img src="Icons/Armor/T_UI_Icon_Armor_LordOfMoria_Boots.png" width="32"> | Lord's Boots | x3 Mitrhill Ingot<br/>x4 Gold Ingot<br/>x8 Star-metal Ingot<br/>x1 Sapphire<br/>x3 Fine Leather<br/>x3 Fine Cloth |
 ### Unlocking Requirements
