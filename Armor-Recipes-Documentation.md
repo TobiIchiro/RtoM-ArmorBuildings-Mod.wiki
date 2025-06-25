@@ -13,12 +13,12 @@ To be able to craft Rohan Armor set you must craft `Rohirrim Spear` and build `R
 Rohan Armor Set armor set can be crafted in `Great Belegost Forge`
 ## Skinbark Armor Set
 ### Recipes
-| Armor name | Recipe |
-| :---:| :---|
-| Skinbark Crwon | x2 Entwood<br/>x2 Elven wood ||
-| Skinbark Gloves | x2 Entwood<br/>x2 Elven wood<br/>x2 Leather |
-| Skinbark | x4 Entwood<br/>x8 Elven wood<br/>x2 Leather |
-| Skinbark Boots | x2 Entwood<br/>x4 Elven wood<br/>x2 Leather |
+| Icon | Armor name | Recipe |
+| :---: | :---: | :--- |
+| <img src="Icons/Armor/T_UI_Icon_Armor_EntPack_Helmet.png" width="64"> | Skinbark Crwon | x2 Entwood<br/>x2 Elven wood |
+| <img src="Icons/Armor/T_UI_Icon_Armor_EntPack_Gloves.png" height="64"> | Skinbark Gloves | x2 Entwood<br/>x2 Elven wood<br/>x2 Leather |
+| <img src="Icons/Armor/T_UI_Icon_Armor_EntPack_Torso.png" width="64"> | Skinbark | x4 Entwood<br/>x8 Elven wood<br/>x2 Leather |
+| <img src="Icons/Armor/T_UI_Icon_Armor_EntPack_Boots.png" width="64"> | Skinbark Boots | x2 Entwood<br/>x4 Elven wood<br/>x2 Leather |
 ### Unlocking Requirements
 To be able to craft Skinbark Armor set you must discover `Entwood` and build `Wellingspring`
 ### Crafting Station
@@ -28,9 +28,9 @@ Skinbark Armor Set armor set can be crafted in `Great Forge of Narvi`
 | Icon | Armor name | Recipe |
 | :---: | :---: | :--- |
 | <img src="Icons/Armor/T_UI_Icon_Armor_OrcHunter_Helmet.png" width="64"> | Orc Hunter Helmet | x2 Khazâd Steel Ingot<br/>x1 Troll Hide | Great Belegost Forge |
-| <img src="Icons/Armor/T_UI_Icon_Armor_OrcHunter_Gloves.png" width="64"> || Orc Hunter Gauntlets | x3 Khazâd Steel Ingot<br/>x1 Troll Hide<br/>x1 Rukhus Skull | Great Nogrod Forge |
-| <img src="Icons/Armor/T_UI_Icon_Armor_OrcHunter_Torso.png" width="64"> || Orc Hunter Armor | x4 Khazâd Steel Ingot<br/>x3 Troll Hide<br/>x1 Rukhus Skull | Great Nogrod Forge |
-| <img src="Icons/Armor/T_UI_Icon_Armor_OrcHunter_Boots.png" width="64"> || Orc Hunter Boots | x2 Khazâd Steel Ingot<br/>x1 Troll Hide<br/>x1 Rukhus Skull | Great Nogrod Forge |
+| <img src="Icons/Armor/T_UI_Icon_Armor_OrcHunter_Gloves.png" height="64"> | Orc Hunter Gauntlets | x3 Khazâd Steel Ingot<br/>x1 Troll Hide<br/>x1 Rukhus Skull | Great Nogrod Forge |
+| <img src="Icons/Armor/T_UI_Icon_Armor_OrcHunter_Torso.png" width="64"> | Orc Hunter Armor | x4 Khazâd Steel Ingot<br/>x3 Troll Hide<br/>x1 Rukhus Skull | Great Nogrod Forge |
+| <img src="Icons/Armor/T_UI_Icon_Armor_OrcHunter_Boots.png" width="64"> | Orc Hunter Boots | x2 Khazâd Steel Ingot<br/>x1 Troll Hide<br/>x1 Rukhus Skull | Great Nogrod Forge |
 ### Unlocking Requirements
 To be able to craft Skinbark Orc Hunter Armor set you must discover `Rukhus Skull` and build `Rukhus Spike`
 ### Crafting Station
