@@ -32,9 +32,9 @@ Skinbark Armor Set armor set can be crafted in `Great Forge of Narvi`
 | Orc Hunter Armor | x4 Khazâd Steel Ingot<br/>x3 Troll Hide<br/>x1 Rukhus Skull | Great Nogrod Forge |
 | Orc Hunter Boots | x2 Khazâd Steel Ingot<br/>x1 Troll Hide<br/>x1 Rukhus Skull | Great Nogrod Forge |
 ### Unlocking Requirements
-To be able to craft Skinbark Armor set you must discover `Rukhus Skull` and build `Rukhus Spike`
+To be able to craft Skinbark Orc Hunter Armor set you must discover `Rukhus Skull` and build `Rukhus Spike`
 ### Crafting Station
-Skinbark Armor Set armor set can be crafted in `Great Nogrod Forge`
+Orc Hunter Armor Armor Set armor set can be crafted in `Great Nogrod Forge`
 ## Lord of Moria Armor Set
 ### Recipes
 | Armor name | Recipe |
@@ -44,14 +44,14 @@ Skinbark Armor Set armor set can be crafted in `Great Nogrod Forge`
 | Lord's Armor | x5 Mitrhill Ingot<br/>x3 Gold Ingot<br/>x6 Star-metal Ingot<br/>x4 Sapphire<br/>x3 Fine Leather<br/>x4 Fine Cloth |
 | Lord's Boots | x3 Mitrhill Ingot<br/>x4 Gold Ingot<br/>x8 Star-metal Ingot<br/>x1 Sapphire<br/>x3 Fine Leather<br/>x3 Fine Cloth |
 ### Unlocking Requirements
-To be able to craft Skinbark Armor set you must discover `Mithril Helmet`, `Mithril Gloves`, `Mithril Armor`, `Mithril Slippers`
+To be able to craft Lord of Moria Armor set you must discover `Mithril Helmet`, `Mithril Gloves`, `Mithril Armor`, `Mithril Slippers`
 ### Crafting Station
-Skinbark Armor Set armor set can be crafted in `Great Mithril Forge`
+Lord of Moria Armor Set armor set can be crafted in `Great Mithril Forge`
 ## Origin Set
 ### Recipes
 ### Unlocking Requirements
-To be able to craft Skinbark Armor set you must discover `Rukhus Skull` and build `Rukhus Spike`
+To be able to craft Origin set you must discover `Rukhus Skull` and build `Rukhus Spike`
 ### Crafting Station
-Skinbark Armor Set armor set can be crafted in `Great Nogrod Forge`
+Origin Set armor set can be crafted in `Great Nogrod Forge`
 
 
