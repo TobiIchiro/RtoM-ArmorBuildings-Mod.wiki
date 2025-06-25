@@ -1,12 +1,12 @@
 # Cosmetic Recipes
 ## Rohan Armor Set
 ### Recipes
-| Armor name | Recipe |
-| :---:| :---|
-| Rohan Helmet | x2 Shanôr Ingot<br/>x1 Leather |
-| Rohan Gauntlets | x3 Shanôr Ingot<br/>x1 Leather<br/>x2 Numenorean Cloth |
-| Rohan Armor | x4 Shanôr Ingot<br/>x4 Leather<br/>x3 Numenorean Cloth |
-| Rohan Boots | x2 Shanôr Ingot<br/>x2 Leather<br/>x4 Numenorean Cloth |
+| Icon | Armor name | Recipe |
+| :---: | :---: | :--- |
+| <img src="Icons/Armor/T_UI_Icon_Armor_Rohan_Helmet.png" width="64"> | Rohan Helmet | x2 Shanôr Ingot<br/>x1 Leather |
+| <img src="Icons/Armor/T_UI_Icon_Armor_Rohan_Gloves.png" height="64"> | Rohan Gauntlets | x3 Shanôr Ingot<br/>x1 Leather<br/>x2 Numenorean Cloth |
+| <img src="Icons/Armor/T_UI_Icon_Armor_Rohan_Torso.png" width="64"> | Rohan Armor | x4 Shanôr Ingot<br/>x4 Leather<br/>x3 Numenorean Cloth |
+| <img src="Icons/Armor/T_UI_Icon_Armor_Rohan_Boots.png" width="64"> | Rohan Boots | x2 Shanôr Ingot<br/>x2 Leather<br/>x4 Numenorean Cloth |
 ### Unlocking Requirements
 To be able to craft Rohan Armor set you must craft `Rohirrim Spear` and build `Rohirrim Banner`
 ### Crafting Station
