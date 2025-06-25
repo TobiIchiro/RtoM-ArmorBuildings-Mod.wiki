@@ -2,7 +2,7 @@
 * [Roadmap](https://github.com/TobiIchiro/RtoM-Armor-Buildings-Mod/wiki/Roadmap)
 * [General Guide]()
     * [Installation Guide]()
-* [Armor Recipes Documentation]()
+* [Armor Recipes Documentation](https://github.com/TobiIchiro/RtoM-Armor-Buildings-Mod/wiki/Cosmetic-Recipes)
     * [Cosmetic Recipes]()
         * [Rohan Pack Set]()
         * [Ent-Craft Pack Set]()
