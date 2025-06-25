@@ -25,12 +25,12 @@ To be able to craft Skinbark Armor set you must discover `Entwood` and build `We
 Skinbark Armor Set armor set can be crafted in `Great Forge of Narvi`
 ## Orc Hunter Armor Set
 ### Recipes
-| Armor name | Recipe |
-| :---: | :--- |
-| Orc Hunter Helmet | x2 Khazâd Steel Ingot<br/>x1 Troll Hide | Great Belegost Forge |
-| Orc Hunter Gauntlets | x3 Khazâd Steel Ingot<br/>x1 Troll Hide<br/>x1 Rukhus Skull | Great Nogrod Forge |
-| Orc Hunter Armor | x4 Khazâd Steel Ingot<br/>x3 Troll Hide<br/>x1 Rukhus Skull | Great Nogrod Forge |
-| Orc Hunter Boots | x2 Khazâd Steel Ingot<br/>x1 Troll Hide<br/>x1 Rukhus Skull | Great Nogrod Forge |
+| Icon | Armor name | Recipe |
+| :---: | :---: | :--- |
+| <img src="Icons/Armor/T_UI_Icon_Armor_OrcHunter_Helmet.png" width="64"> | Orc Hunter Helmet | x2 Khazâd Steel Ingot<br/>x1 Troll Hide | Great Belegost Forge |
+| <img src="Icons/Armor/T_UI_Icon_Armor_OrcHunter_Gloves.png" width="64"> || Orc Hunter Gauntlets | x3 Khazâd Steel Ingot<br/>x1 Troll Hide<br/>x1 Rukhus Skull | Great Nogrod Forge |
+| <img src="Icons/Armor/T_UI_Icon_Armor_OrcHunter_Torso.png" width="64"> || Orc Hunter Armor | x4 Khazâd Steel Ingot<br/>x3 Troll Hide<br/>x1 Rukhus Skull | Great Nogrod Forge |
+| <img src="Icons/Armor/T_UI_Icon_Armor_OrcHunter_Boots.png" width="64"> || Orc Hunter Boots | x2 Khazâd Steel Ingot<br/>x1 Troll Hide<br/>x1 Rukhus Skull | Great Nogrod Forge |
 ### Unlocking Requirements
 To be able to craft Skinbark Orc Hunter Armor set you must discover `Rukhus Skull` and build `Rukhus Spike`
 ### Crafting Station
@@ -38,7 +38,7 @@ Orc Hunter Armor Armor Set armor set can be crafted in `Great Nogrod Forge`
 ## Lord of Moria Armor Set
 ### Recipes
 | Icon | Armor name | Recipe |
-| :---:| :---:| :---|
+| :---: | :---: | :--- |
 | <img src="Icons/Armor/T_UI_Icon_Armor_LordOfMoria_Helmet.png" width="64"> | Lord's Coronet | x2 Mitrhill Ingot<br/>x1 Gold Ingot<br/>x2 Star-metal Ingot<br/>x3 Sapphire<br/>x1 Fine Leather |
 | <img src="Icons/Armor/T_UI_Icon_Armor_LordOfMoria_Gloves.png" height="64"> | Lord's Gloves | x4 Mitrhill Ingot<br/>x2 Gold Ingot<br/>x4 Star-metal Ingot<br/>x2 Sapphire<br/>x4 Fine Leather |
 | <img src="Icons/Armor/T_UI_Icon_Armor_LordOfMoria_Torso.png" width="64"> | Lord's Armor | x5 Mitrhill Ingot<br/>x3 Gold Ingot<br/>x6 Star-metal Ingot<br/>x4 Sapphire<br/>x3 Fine Leather<br/>x4 Fine Cloth |
