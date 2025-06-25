@@ -3,7 +3,7 @@
 ### Recipes
 | Armor name | Recipe |
 | --- | --- |
-| ![Rohan Helmet](Icons/Armor/T_UI_Icon_Armor_LordOfMoria_Boots.png =64x64) Rohan Helmet | x2 Shanôr Ingot<br/>x1 Leather |
+| <img src="Icons/Armor/T_UI_Icon_Armor_LordOfMoria_Boots.png" width="64"> Rohan Helmet | x2 Shanôr Ingot<br/>x1 Leather |
 | Rohan Gauntlets | x3 Shanôr Ingot<br/>x1 Leather<br/>x2 Numenorean Cloth |
 | Rohan Armor | x4 Shanôr Ingot<br/>x4 Leather<br/>x3 Numenorean Cloth |
 | Rohan Boots | x2 Shanôr Ingot<br/>x2 Leather<br/>x4 Numenorean Cloth |
