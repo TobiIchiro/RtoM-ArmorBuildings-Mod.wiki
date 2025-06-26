@@ -61,8 +61,8 @@
 - [ ] Add floors
     - [ ] Moria/Content/Art/Assets/Kits/Architecture/City/City_Floor_3x3m_A
     - [ ] Moria/Content/Art/Assets/Kits/Architecture/City/City_Floor_3x3m_B
-    - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor_3x3m_A
-    - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor_3x3m_B
+    - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor_3x3m_A w/texture Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor/Materials/Subrubs_Floor_Tileable_A/MI_Suburbs_Floor_A_Light
+    - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor_3x3m_B w/texture Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Materials/Suburbs_Floor_Stone/MI_Cavern_Floor_Stone_C
     - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor_3x3m_C
     - [ ] Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Suburbs_Floor_Wood_300x300x010_C
     - [ ] Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Suburbs_Floor_Stone_300x300x030_A
