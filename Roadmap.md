@@ -63,9 +63,12 @@
     - [ ] Moria/Content/Art/Assets/Kits/Architecture/City/City_Floor_3x3m_B (Not Found BluePrint)
     - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor_3x3m_A w/texture Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor/Materials/Subrubs_Floor_Tileable_A/MI_Suburbs_Floor_A_Light (BluePrint Not Found)
     - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor_3x3m_B w/texture Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Materials/Suburbs_Floor_Stone/MI_Cavern_Floor_Stone_C (BluePrint Not Found)
-    - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor_3x3m_C
+    - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor_3x3m_C (BluePrint Not Found)
     - [x] BP_Floor_Wood_300x300x010_C_Breakable
-    - [ ] Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Suburbs_Floor_Stone_300x300x030_A)
+    - [ ] Framed Stone Floor
+        - Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Floor_Stone_300x300x010_D
+        - Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Suburbs_Floor_Stone_300x300x030_A
+        - Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Suburbs_Floor_Stone_300x300x050_A
 - [ ] Add Decoration
     - [ ] Moria/Content/Environments/Models/Furnishings/Meshes/SM_Deco_BearSculpt_A (only if not added in Beorn DLC)
     - [ ] Moria/Content/LevelDesign/Architecture/Suburbs/BP_Suburb_Stairs_Trim_Pillar_C_Breakable
