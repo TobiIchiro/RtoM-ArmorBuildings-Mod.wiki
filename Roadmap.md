@@ -59,13 +59,16 @@
     - [ ] Crude_Floor_Wood_V2 (Crude_Floor_Wood_V2)
     - [x] Advanced_Stairs_Railing_1m_V2 (Advanced_Stairs_Railing_1m_V2)
 - [ ] Add floors
-    - [ ] Moria/Content/Art/Assets/Kits/Architecture/City/City_Floor_3x3m_A
-    - [ ] Moria/Content/Art/Assets/Kits/Architecture/City/City_Floor_3x3m_B
-    - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor_3x3m_A w/texture Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor/Materials/Subrubs_Floor_Tileable_A/MI_Suburbs_Floor_A_Light
-    - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor_3x3m_B w/texture Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Materials/Suburbs_Floor_Stone/MI_Cavern_Floor_Stone_C
+    - [ ] Moria/Content/Art/Assets/Kits/Architecture/City/City_Floor_3x3m_A (Not Found BluePrint)
+    - [ ] Moria/Content/Art/Assets/Kits/Architecture/City/City_Floor_3x3m_B (Not Found BluePrint)
+    - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor_3x3m_A w/texture Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor/Materials/Subrubs_Floor_Tileable_A/MI_Suburbs_Floor_A_Light (BluePrint Not Found)
+    - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor_3x3m_B w/texture Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Materials/Suburbs_Floor_Stone/MI_Cavern_Floor_Stone_C (BluePrint Not Found)
     - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Floor_3x3m_C
-    - [ ] Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Suburbs_Floor_Wood_300x300x010_C
-    - [ ] Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Suburbs_Floor_Stone_300x300x030_A
+    - [x] BP_Floor_Wood_300x300x010_C_Breakable
+    - [ ] Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Suburbs_Floor_Stone_300x300x030_A)
 - [ ] Add Decoration
     - [ ] Moria/Content/Environments/Models/Furnishings/Meshes/SM_Deco_BearSculpt_A (only if not added in Beorn DLC)
     - [ ] Moria/Content/LevelDesign/Architecture/Suburbs/BP_Suburb_Stairs_Trim_Pillar_C_Breakable
+- [ ] Add Ceilings
+    - [ ] Moria/Content/LevelDesign/Architecture/Suburbs/BP_Suburbs_Ceiling_3x3m_Center_A
+    - [ ] Moria/Content/LevelDesign/Architecture/Suburbs/BP_Suburbs_Ceiling_3x3m_Corner_A
