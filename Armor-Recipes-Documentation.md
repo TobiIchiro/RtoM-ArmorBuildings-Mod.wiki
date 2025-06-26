@@ -49,9 +49,17 @@ To be able to craft Lord of Moria Armor set you must discover `Mithril Helmet`, 
 Lord of Moria Armor Set armor set can be crafted in `Great Mithril Forge`
 ## Origin Set
 ### Recipes
+| Icon | Armor name | Recipe |
+| :---: | :---: | :--- |
+| | Blue Mountains Outfit | |
+| | Coastal Mountains Outfit | |
+| | Glittering Caves Outfit | |
+| | Iron Hills Mountains Outfit | |
+| | Loneley Mountains Outfit | |
+| | Red Mountains Outfit | |
 ### Unlocking Requirements
-To be able to craft Origin set you must discover `Rukhus Skull` and build `Rukhus Spike`
+To be able to craft Origin set you must discover `Hide` and build `Workbench`
 ### Crafting Station
-Origin Set armor set can be crafted in `Great Nogrod Forge`
+Origin Set armor set can be crafted in `Workbench`
 
 
