@@ -51,12 +51,12 @@ Lord of Moria Armor Set armor set can be crafted in `Great Mithril Forge`
 ### Recipes
 | Icon | Armor name | Recipe |
 | :---: | :---: | :--- |
-| | Blue Mountains Outfit | |
-| | Coastal Mountains Outfit | |
-| | Glittering Caves Outfit | |
-| | Iron Hills Mountains Outfit | |
-| | Loneley Mountains Outfit | |
-| | Red Mountains Outfit | |
+| | Blue Mountains Outfit | x10 Cloth Scraps<br/>x4 Hide |
+| | Coastal Mountains Outfit | x10 Cloth Scraps<br/>x4 Hide |
+| | Glittering Caves Outfit | x10 Cloth Scraps<br/>x4 Hide |
+| | Iron Hills Mountains Outfit | x10 Cloth Scraps<br/>x4 Hide |
+| | Loneley Mountains Outfit | x10 Cloth Scraps<br/>x4 Hide |
+| | Red Mountains Outfit | x10 Cloth Scraps<br/>x4 Hide |
 ### Unlocking Requirements
 To be able to craft Origin set you must discover `Hide` and build `Workbench`
 ### Crafting Station
