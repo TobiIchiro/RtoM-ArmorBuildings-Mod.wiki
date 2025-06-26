@@ -67,5 +67,5 @@
     - [ ] Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Suburbs_Floor_Wood_300x300x010_C
     - [ ] Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Suburbs_Floor_Stone_300x300x030_A
 - [ ] Add Decoration
-    - [ ] Moria/Content/Environments/Models/Furnishings/Meshes/SM_Deco_BearSculpt_A
+    - [ ] Moria/Content/Environments/Models/Furnishings/Meshes/SM_Deco_BearSculpt_A (only if not added in Beorn DLC)
     - [ ] Moria/Content/LevelDesign/Architecture/Suburbs/BP_Suburb_Stairs_Trim_Pillar_C_Breakable
