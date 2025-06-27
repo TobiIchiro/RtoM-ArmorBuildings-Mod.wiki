@@ -39,12 +39,16 @@ Example:<br/>
     ```
 2. Download the Recipe Template
 3. Modification of the Recipe Template
-    * Paste Name:
+    * Paste Name:<br/>
         Paste your armor name in line 8 and line 34<br/>
         `"Name": "EntPack_EntSet_HelmetArmor"`<br/>
         ...<br/>
         `"Value": "Armor.EntPack_EntSet_HelmetArmor"`
-    * Selecting your Crafting Station
+    * Selecting your Crafting Station:<br/>
+        On line 85 write your crefting sation<br/>
+        `"Value": "CraftingStation_FloodedForge"`<br/>
+        For a list of crafting station visit: [Crafting Station List]()
+
 
 
 4. Go to last entry of `Exports.Table.Data` and after it paste your Recipe
