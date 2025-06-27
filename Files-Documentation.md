@@ -43,7 +43,8 @@ Example:<br/>
         Paste your armor name in line 8 and line 34<br/>
         ```
         "Name": "EntPack_EntSet_HelmetArmor"
-        ...
+        ```
+        ```
         "Value": "Armor.EntPack_EntSet_HelmetArmor"
         ```
 
