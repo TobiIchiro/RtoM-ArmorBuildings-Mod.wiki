@@ -7,8 +7,8 @@
 1. Download Retoc and extract `.zip` file on working directory i.e `WorkingDirectory/Retoc`
 2. Open a terminal where Retoc.exe is located
 3. Type this command in terminal:<br\>
-`.\Retoc.exe --version \retoc.exe to-legacy --version UE4_27 [path to Moria-WindowsNoEditor] [path to unpack]`<br\>
-Example:<br\>
+`.\Retoc.exe --version \retoc.exe to-legacy --version UE4_27 [path to Moria-WindowsNoEditor] [path to unpack]`<br/>
+Example:<br/>
 `.\retoc.exe to-legacy --version UE4_27 E:\Juegos\Epic\ReturnToMoria\Moria\Content\Paks F:\RtoM\retocExports`
 
 # Add Custom Recipe
