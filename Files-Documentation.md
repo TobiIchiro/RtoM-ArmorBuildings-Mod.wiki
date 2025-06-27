@@ -1,0 +1,41 @@
+# Needed Software
+* [Retoc](https://github.com/trumank/retoc/releases/latest)
+* [UAssetGUI](https://github.com/atenfyr/UAssetGUI/releases/latest)
+* [FModel](https://fmodel.app/)
+* [Visual Studio Code](https://code.visualstudio.com/)
+# Unpacking
+1. Download Retoc and extract `.zip` file on working directory i.e `WorkingDirectory/Retoc`
+2. Open a terminal where Retoc.exe is located
+3. Type this command in terminal
+`.\Retoc.exe --version \retoc.exe to-legacy --version UE4_27 [path to Moria-WindowsNoEditor] [path to unpack]`
+Example:
+`.\retoc.exe to-legacy --version UE4_27 E:\Juegos\Epic\ReturnToMoria\Moria\Content\Paks F:\RtoM\retocExports`
+
+# Add Custom Recipe
+1. Download UAssetGUI and Visual Studio Code or other `JSON` Editor
+2. Open UAssetGUI and look for `DT_ItemRecipes.uasset` and `DT_Armor.uasset`
+    > [!TIP]
+    > You can find it in `UnpackedFolder/Moria/Content/Tech/Data/Items` Change `UnpackedFolder` to where you unpacked the game
+3. Save the files as `DT_ItemRecipes.json` and `DT_Armor.json` inside other directory let's call it `jsonFiles`
+4. Open your  `JSON` Editor, open `DT_ItemRecipes.json` and `DT_Armor.json`
+## DT_Armor.json
+1. Here you will look for the name of the armor you want to be craftable.
+    > [!TIP]
+    > You can find it in `NameMap` section
+2. Copy the name
+## DT_ItemRecipes.json
+1. Go to `NameMap`section and after look for `"Object"`, add a comma and paste like this:
+    ```
+    "Object",
+    "Armor.[ArmorName]",
+    "[ArmorName]"
+    ```
+    > [!TIP]
+    > It should like this:
+    ```
+    "Object",
+    "Armor.EntPack_EntSet_HelmetArmor",
+    "EntPack_EntSet_HelmetArmor"
+    ```
+## Recipe Template
+# Repacking
