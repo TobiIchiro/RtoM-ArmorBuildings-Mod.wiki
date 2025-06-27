@@ -37,5 +37,14 @@ Example:<br/>
     "Armor.EntPack_EntSet_HelmetArmor",
     "EntPack_EntSet_HelmetArmor"
     ```
+2. Download the Recipe Template
+3. Modification of the Recipe Template
+    _ Paste Name:
+        Paste your armor name in line 8 and line 34
+        `"Name": "EntPack_EntSet_HelmetArmor"`
+        ...
+        `"Value": "Armor.EntPack_EntSet_HelmetArmor"`
+
+4. Go to last entry of `Exports.Table.Data` and after it paste your Recipe
 ## Recipe Template
 # Repacking
