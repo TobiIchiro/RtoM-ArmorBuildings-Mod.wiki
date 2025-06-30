@@ -13,7 +13,7 @@
         * [Unpacking](https://github.com/TobiIchiro/RtoM-Armor-Buildings-Mod/wiki/Files-Documentation#unpacking)
         * [Add Custom Recipe](https://github.com/TobiIchiro/RtoM-Armor-Buildings-Mod/wiki/Files-Documentation#add-custom-recipe)
             * [Recipe Template](https://github.com/TobiIchiro/RtoM-Armor-Buildings-Mod/wiki/Item-Recipe-Template)
-        * [Repacking]()
+        * [Repacking](https://github.com/TobiIchiro/RtoM-Armor-Buildings-Mod/wiki/Files-Documentation#repacking)
 * [Custom Construction Documentation]()
     * [Restored Constructions]()
     * [New Constructions]()
