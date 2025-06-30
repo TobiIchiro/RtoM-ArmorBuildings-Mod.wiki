@@ -65,3 +65,7 @@ Example:<br/>
 `\retoc.exe to-zen --version UE4_27 [path to MyMod_P] [path to save MyMod_P.utoc]`<br/>
 Example:<br/>
 `.\retoc.exe to-zen --version UE4_27 F:\RtoM\modsRepository\RtoMCustomArmors_P F:\RtoM\modsRepository\mod\RtoMCustomArmors_P`
+
+
+> [!IMPORTANT]
+> if the mod stops updating with each mayor update (TU) follow [Mantain Mod Guide]()

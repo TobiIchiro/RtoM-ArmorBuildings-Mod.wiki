@@ -1,3 +1,6 @@
+# Aditional utilities
+- [ ] Python program to automate Armor Recipes Injection every Game TU (Title Update)
+- [ ] Python program to automate Construction Recipes Injection every Game TU (Title Update)
 # Armor
 - [x] Add Ent-craft Pack DLC Armor
 - [x] Add Rohan Pack DLC Armor
