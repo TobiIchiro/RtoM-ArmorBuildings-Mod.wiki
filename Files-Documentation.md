@@ -7,7 +7,7 @@
 1. Download Retoc and extract `.zip` file on working directory i.e `WorkingDirectory/Retoc`
 2. Open a terminal where Retoc.exe is located
 3. Type this command in terminal:<br\>
-`.\Retoc.exe --version \retoc.exe to-legacy --version UE4_27 [path to Moria-WindowsNoEditor] [path to unpack]`<br/>
+`.\retoc.exe to-legacy --version UE4_27 [path to Moria-WindowsNoEditor] [path to unpack]`<br/>
 Example:<br/>
 `.\retoc.exe to-legacy --version UE4_27 E:\Juegos\Epic\ReturnToMoria\Moria\Content\Paks F:\RtoM\retocExports`
 
@@ -58,5 +58,10 @@ Example:<br/>
 5. Save `DT_ItemRecipes.json`
 6. Open `DT_ItemRecipes.json` using `UAssetGUI`
 7. Save as DT_ItemRecipes`.uasset` in your mod directory, following the same path<br/>
-    `/Moria/Content/Tech/Data/Items/`
+    `MyMod_P/Moria/Content/Tech/Data/Items/`
 # Repacking
+1. Open a terminal where Retoc.exe is located
+2. Type this command in terminal:<br\>
+`\retoc.exe to-zen --version UE4_27 [path to MyMod_P] [path to save MyMod_P.utoc]`<br/>
+Example:<br/>
+`.\retoc.exe to-zen --version UE4_27 F:\RtoM\modsRepository\RtoMCustomArmors_P F:\RtoM\modsRepository\mod\RtoMCustomArmors_P`
