@@ -35,7 +35,8 @@ Example:<br/>
     "Armor.EntPack_EntSet_HelmetArmor",
     "EntPack_EntSet_HelmetArmor"
     ```
-2. Download the Recipe Template
+2. Download the Recipe Template<br/>
+    [Item Recipe Template](https://github.com/TobiIchiro/RtoM-Armor-Buildings-Mod/wiki/Item-Recipe-Template)
 3. Modification of the Recipe Template
     * Paste Name:<br/>
         Paste your armor name in line 8 and line 34<br/>
@@ -47,9 +48,15 @@ Example:<br/>
         `"Value": "CraftingStation_FloodedForge"`<br/>
         If you wanto to add more crafting stations, copy everything from line 65 to 88. Add a comma after `}` and paste what you've copied.
         For a list of crafting station visit: [Crafting Station List](https://github.com/TobiIchiro/RtoM-Armor-Buildings-Mod/wiki/Lists#crafting-stations-list)
-
-
-
+    * Selecting your materials:<br/>
+        Look for `DefaultRequiredMaterials`, then scroll down to find `MaterialHandle`, then `RowName`, in value type your desired material.<br/>
+        Scroll down to find count and edit the amount of items.<br/>
+        If you want to add more materials, copy from the template, lines 174-245
+    * Required Materials
+    * Required Constructions
 4. Go to last entry of `Exports.Table.Data` and after it paste your Recipe
-## Recipe Template
+5. Save `DT_ItemRecipes.json`
+6. Open `DT_ItemRecipes.json` using `UAssetGUI`
+7. Save as DT_ItemRecipes`.uasset` in your mod directory, following the same path<br/>
+    `/Moria/Content/Tech/Data/Items/`
 # Repacking
