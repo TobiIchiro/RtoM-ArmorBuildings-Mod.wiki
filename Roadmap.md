@@ -76,5 +76,5 @@
     - [ ] Moria/Content/Environments/Models/Furnishings/Meshes/SM_Deco_BearSculpt_A (only if not added in Beorn DLC)
     - [ ] Moria/Content/LevelDesign/Architecture/Suburbs/BP_Suburb_Stairs_Trim_Pillar_C_Breakable
 - [ ] Add Ceilings
-    - [ ] Moria/Content/LevelDesign/Architecture/Suburbs/BP_Suburbs_Ceiling_3x3m_Center_A
-    - [ ] Moria/Content/LevelDesign/Architecture/Suburbs/BP_Suburbs_Ceiling_3x3m_Corner_A
+    - [x] Moria/Content/LevelDesign/Architecture/Suburbs/BP_Suburbs_Ceiling_3x3m_Center_A
+    - [x] Moria/Content/LevelDesign/Architecture/Suburbs/BP_Suburbs_Ceiling_3x3m_Corner_A
