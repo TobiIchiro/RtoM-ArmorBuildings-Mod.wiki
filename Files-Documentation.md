@@ -20,7 +20,6 @@ Example:<br/>
 4. Open your  `JSON` Editor, open `DT_ItemRecipes.json` and `DT_Armor.json`
 ## DT_Armor.json
 1. Here you will look for the name of the armor you want to be craftable.
-    > [!TIP]
     > You can find it in `NameMap` section
 2. Copy the name
 ## DT_ItemRecipes.json
@@ -30,7 +29,6 @@ Example:<br/>
     "Armor.[ArmorName]",
     "[ArmorName]"
     ```
-    > [!TIP]
     > It should like this:
     ```
     "Object",
@@ -47,6 +45,7 @@ Example:<br/>
     * Selecting your Crafting Station:<br/>
         On line 85 write your crefting sation<br/>
         `"Value": "CraftingStation_FloodedForge"`<br/>
+        If you wanto to add more crafting stations, copy everything from line 65 to 88. Add a comma after `}` and paste what you've copied.
         For a list of crafting station visit: [Crafting Station List]()
 
 
