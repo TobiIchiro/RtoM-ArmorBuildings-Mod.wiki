@@ -68,4 +68,4 @@ Example:<br/>
 
 
 > [!IMPORTANT]
-> if the mod stops updating with each mayor update (TU) follow [Mantain Mod Guide]()
+> if the mod stops updating with each mayor update (TU) follow [Mantain Mod Guide](https://github.com/TobiIchiro/RtoM-Armor-Buildings-Mod/wiki/Mantain-Mod-Guide#custom-armor-recipes-mod)
