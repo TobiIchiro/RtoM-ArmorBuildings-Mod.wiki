@@ -1,5 +1,6 @@
 ## Crafting Stations List
 | Name | Ingame_name |
+|--- | --- |
 | Khuzdul Forge | CraftingStation_AdvancedForge |
 | Ufûhan Furnace | CraftingStation_AdvancedFurnace |
 | Forge | CraftingStation_BasicForge |

@@ -46,7 +46,7 @@ Example:<br/>
         On line 85 write your crefting sation<br/>
         `"Value": "CraftingStation_FloodedForge"`<br/>
         If you wanto to add more crafting stations, copy everything from line 65 to 88. Add a comma after `}` and paste what you've copied.
-        For a list of crafting station visit: [Crafting Station List]()
+        For a list of crafting station visit: [Crafting Station List](https://github.com/TobiIchiro/RtoM-Armor-Buildings-Mod/wiki/Lists#crafting-stations-list)
 
 
 
