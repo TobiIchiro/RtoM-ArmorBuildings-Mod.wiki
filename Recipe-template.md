@@ -164,21 +164,8 @@
             "Value": []
         },
         {
-        "$type": "UAssetAPI.PropertyTypes.Objects.ArrayPropertyData, UAssetAPI",
-        "ArrayType": "StructProperty",
-        "Name": "DefaultRequiredMaterials",
-        "ArrayIndex": 0,
-        "IsZero": false,
-        "PropertyTagFlags": "None",
-        "PropertyTagExtensions": "NoExtension",
-        "Value": [
-            {
-            "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
-            "StructType": "MorRequiredRecipeMaterial",
-            "SerializeNone": true,
-            "StructGUID": "{00000000-0000-0000-0000-000000000000}",
-            "SerializationControl": "NoExtension",
-            "Operation": "None",
+            "$type": "UAssetAPI.PropertyTypes.Objects.ArrayPropertyData, UAssetAPI",
+            "ArrayType": "StructProperty",
             "Name": "DefaultRequiredMaterials",
             "ArrayIndex": 0,
             "IsZero": false,
@@ -186,181 +173,80 @@
             "PropertyTagExtensions": "NoExtension",
             "Value": [
                 {
-                "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
-                "StructType": "MorAnyItemRowHandle",
-                "SerializeNone": true,
-                "StructGUID": "{00000000-0000-0000-0000-000000000000}",
-                "SerializationControl": "NoExtension",
-                "Operation": "None",
-                "Name": "MaterialHandle",
-                "ArrayIndex": 0,
-                "IsZero": false,
-                "PropertyTagFlags": "None",
-                "PropertyTagExtensions": "NoExtension",
-                "Value": [
-                    {
-                    "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
-                    "Name": "RowName",
+                    "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
+                    "StructType": "MorRequiredRecipeMaterial",
+                    "SerializeNone": true,
+                    "StructGUID": "{00000000-0000-0000-0000-000000000000}",
+                    "SerializationControl": "NoExtension",
+                    "Operation": "None",
+                    "Name": "DefaultRequiredMaterials",
                     "ArrayIndex": 0,
                     "IsZero": false,
                     "PropertyTagFlags": "None",
                     "PropertyTagExtensions": "NoExtension",
-                    "Value": ""
-                    }
-                ]
-                },
-                {
-                "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
-                "StructType": "MorCategoryTagRowHandle",
-                "SerializeNone": true,
-                "StructGUID": "{00000000-0000-0000-0000-000000000000}",
-                "SerializationControl": "NoExtension",
-                "Operation": "None",
-                "Name": "WildcardHandle",
-                "ArrayIndex": 0,
-                "IsZero": false,
-                "PropertyTagFlags": "None",
-                "PropertyTagExtensions": "NoExtension",
-                "Value": [
-                    {
-                    "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
-                    "Name": "RowName",
-                    "ArrayIndex": 0,
-                    "IsZero": false,
-                    "PropertyTagFlags": "None",
-                    "PropertyTagExtensions": "NoExtension",
-                    "Value": "None"
-                    }
-                ]
-                },
-                {
-                "$type": "UAssetAPI.PropertyTypes.Objects.IntPropertyData, UAssetAPI",
-                "Name": "Count",
-                "ArrayIndex": 0,
-                "IsZero": false,
-                "PropertyTagFlags": "None",
-                "PropertyTagExtensions": "NoExtension",
-                "Value": 2
+                    "Value": [
+                        {
+                            "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
+                            "StructType": "MorAnyItemRowHandle",
+                            "SerializeNone": true,
+                            "StructGUID": "{00000000-0000-0000-0000-000000000000}",
+                            "SerializationControl": "NoExtension",
+                            "Operation": "None",
+                            "Name": "MaterialHandle",
+                            "ArrayIndex": 0,
+                            "IsZero": false,
+                            "PropertyTagFlags": "None",
+                            "PropertyTagExtensions": "NoExtension",
+                            "Value": [
+                                {
+                                "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+                                "Name": "RowName",
+                                "ArrayIndex": 0,
+                                "IsZero": false,
+                                "PropertyTagFlags": "None",
+                                "PropertyTagExtensions": "NoExtension",
+                                "Value": ""
+                                }
+                            ]
+                        },
+                        {
+                            "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
+                            "StructType": "MorCategoryTagRowHandle",
+                            "SerializeNone": true,
+                            "StructGUID": "{00000000-0000-0000-0000-000000000000}",
+                            "SerializationControl": "NoExtension",
+                            "Operation": "None",
+                            "Name": "WildcardHandle",
+                            "ArrayIndex": 0,
+                            "IsZero": false,
+                            "PropertyTagFlags": "None",
+                            "PropertyTagExtensions": "NoExtension",
+                            "Value": [
+                                {
+                                "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+                                "Name": "RowName",
+                                "ArrayIndex": 0,
+                                "IsZero": false,
+                                "PropertyTagFlags": "None",
+                                "PropertyTagExtensions": "NoExtension",
+                                "Value": "None"
+                                }
+                            ]
+                        },
+                        {
+                            "$type": "UAssetAPI.PropertyTypes.Objects.IntPropertyData, UAssetAPI",
+                            "Name": "Count",
+                            "ArrayIndex": 0,
+                            "IsZero": false,
+                            "PropertyTagFlags": "None",
+                            "PropertyTagExtensions": "NoExtension",
+                            "Value": 2
+                        }
+                    ]
                 }
             ]
-            }
-        ]
         },
         {
-        "$type": "UAssetAPI.PropertyTypes.Objects.ArrayPropertyData, UAssetAPI",
-        "ArrayType": "StructProperty",
-        "DummyStruct": {
-            "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
-            "StructType": "MorConstructionRowHandle",
-            "SerializeNone": true,
-            "StructGUID": "{00000000-0000-0000-0000-000000000000}",
-            "SerializationControl": "NoExtension",
-            "Operation": "None",
-            "Name": "DefaultRequiredConstructions",
-            "ArrayIndex": 0,
-            "IsZero": false,
-            "PropertyTagFlags": "None",
-            "PropertyTagExtensions": "NoExtension",
-            "Value": []
-        },
-        "Name": "DefaultRequiredConstructions",
-        "ArrayIndex": 0,
-        "IsZero": false,
-        "PropertyTagFlags": "None",
-        "PropertyTagExtensions": "NoExtension",
-        "Value": []
-        },
-        {
-        "$type": "UAssetAPI.PropertyTypes.Objects.BoolPropertyData, UAssetAPI",
-        "Name": "bHasSandboxUnlockOverride",
-        "ArrayIndex": 0,
-        "IsZero": false,
-        "PropertyTagFlags": "None",
-        "PropertyTagExtensions": "NoExtension",
-        "Value": false
-        },
-        {
-        "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
-        "StructType": "MorRecipeUnlock",
-        "SerializeNone": true,
-        "StructGUID": "{00000000-0000-0000-0000-000000000000}",
-        "SerializationControl": "NoExtension",
-        "Operation": "None",
-        "Name": "SandboxUnlocks",
-        "ArrayIndex": 0,
-        "IsZero": false,
-        "PropertyTagFlags": "None",
-        "PropertyTagExtensions": "NoExtension",
-        "Value": [
-            {
-            "$type": "UAssetAPI.PropertyTypes.Objects.EnumPropertyData, UAssetAPI",
-            "EnumType": "EMorRecipeUnlockType",
-            "InnerType": "EMorRecipeUnlockType",
-            "Name": "UnlockType",
-            "ArrayIndex": 0,
-            "IsZero": false,
-            "PropertyTagFlags": "None",
-            "PropertyTagExtensions": "NoExtension",
-            "Value": "EMorRecipeUnlockType::Manual"
-            },
-            {
-            "$type": "UAssetAPI.PropertyTypes.Objects.IntPropertyData, UAssetAPI",
-            "Name": "NumFragments",
-            "ArrayIndex": 0,
-            "IsZero": false,
-            "PropertyTagFlags": "None",
-            "PropertyTagExtensions": "NoExtension",
-            "Value": 1
-            },
-            {
-            "$type": "UAssetAPI.PropertyTypes.Objects.ArrayPropertyData, UAssetAPI",
-            "ArrayType": "StructProperty",
-            "DummyStruct": {
-                "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
-                "StructType": "MorRecipeFragmentRowHandle",
-                "SerializeNone": true,
-                "StructGUID": "{00000000-0000-0000-0000-000000000000}",
-                "SerializationControl": "NoExtension",
-                "Operation": "None",
-                "Name": "UnlockRequiredFragments",
-                "ArrayIndex": 0,
-                "IsZero": false,
-                "PropertyTagFlags": "None",
-                "PropertyTagExtensions": "NoExtension",
-                "Value": []
-            },
-            "Name": "UnlockRequiredFragments",
-            "ArrayIndex": 0,
-            "IsZero": false,
-            "PropertyTagFlags": "None",
-            "PropertyTagExtensions": "NoExtension",
-            "Value": []
-            },
-            {
-            "$type": "UAssetAPI.PropertyTypes.Objects.ArrayPropertyData, UAssetAPI",
-            "ArrayType": "StructProperty",
-            "DummyStruct": {
-                "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
-                "StructType": "MorAnyItemRowHandle",
-                "SerializeNone": true,
-                "StructGUID": "{00000000-0000-0000-0000-000000000000}",
-                "SerializationControl": "NoExtension",
-                "Operation": "None",
-                "Name": "UnlockRequiredItems",
-                "ArrayIndex": 0,
-                "IsZero": false,
-                "PropertyTagFlags": "None",
-                "PropertyTagExtensions": "NoExtension",
-                "Value": []
-            },
-            "Name": "UnlockRequiredItems",
-            "ArrayIndex": 0,
-            "IsZero": false,
-            "PropertyTagFlags": "None",
-            "PropertyTagExtensions": "NoExtension",
-            "Value": []
-            },
-            {
             "$type": "UAssetAPI.PropertyTypes.Objects.ArrayPropertyData, UAssetAPI",
             "ArrayType": "StructProperty",
             "DummyStruct": {
@@ -370,21 +256,135 @@
                 "StructGUID": "{00000000-0000-0000-0000-000000000000}",
                 "SerializationControl": "NoExtension",
                 "Operation": "None",
-                "Name": "UnlockRequiredConstructions",
+                "Name": "DefaultRequiredConstructions",
                 "ArrayIndex": 0,
                 "IsZero": false,
                 "PropertyTagFlags": "None",
                 "PropertyTagExtensions": "NoExtension",
                 "Value": []
             },
-            "Name": "UnlockRequiredConstructions",
+            "Name": "DefaultRequiredConstructions",
             "ArrayIndex": 0,
             "IsZero": false,
             "PropertyTagFlags": "None",
             "PropertyTagExtensions": "NoExtension",
             "Value": []
-            }
-        ]
+        },
+        {
+            "$type": "UAssetAPI.PropertyTypes.Objects.BoolPropertyData, UAssetAPI",
+            "Name": "bHasSandboxUnlockOverride",
+            "ArrayIndex": 0,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTagExtensions": "NoExtension",
+            "Value": false
+        },
+        {
+            "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
+            "StructType": "MorRecipeUnlock",
+            "SerializeNone": true,
+            "StructGUID": "{00000000-0000-0000-0000-000000000000}",
+            "SerializationControl": "NoExtension",
+            "Operation": "None",
+            "Name": "SandboxUnlocks",
+            "ArrayIndex": 0,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTagExtensions": "NoExtension",
+            "Value": [
+                {
+                "$type": "UAssetAPI.PropertyTypes.Objects.EnumPropertyData, UAssetAPI",
+                "EnumType": "EMorRecipeUnlockType",
+                "InnerType": "EMorRecipeUnlockType",
+                "Name": "UnlockType",
+                "ArrayIndex": 0,
+                "IsZero": false,
+                "PropertyTagFlags": "None",
+                "PropertyTagExtensions": "NoExtension",
+                "Value": "EMorRecipeUnlockType::Manual"
+                },
+                {
+                "$type": "UAssetAPI.PropertyTypes.Objects.IntPropertyData, UAssetAPI",
+                "Name": "NumFragments",
+                "ArrayIndex": 0,
+                "IsZero": false,
+                "PropertyTagFlags": "None",
+                "PropertyTagExtensions": "NoExtension",
+                "Value": 1
+                },
+                {
+                "$type": "UAssetAPI.PropertyTypes.Objects.ArrayPropertyData, UAssetAPI",
+                "ArrayType": "StructProperty",
+                "DummyStruct": {
+                    "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
+                    "StructType": "MorRecipeFragmentRowHandle",
+                    "SerializeNone": true,
+                    "StructGUID": "{00000000-0000-0000-0000-000000000000}",
+                    "SerializationControl": "NoExtension",
+                    "Operation": "None",
+                    "Name": "UnlockRequiredFragments",
+                    "ArrayIndex": 0,
+                    "IsZero": false,
+                    "PropertyTagFlags": "None",
+                    "PropertyTagExtensions": "NoExtension",
+                    "Value": []
+                },
+                "Name": "UnlockRequiredFragments",
+                "ArrayIndex": 0,
+                "IsZero": false,
+                "PropertyTagFlags": "None",
+                "PropertyTagExtensions": "NoExtension",
+                "Value": []
+                },
+                {
+                "$type": "UAssetAPI.PropertyTypes.Objects.ArrayPropertyData, UAssetAPI",
+                "ArrayType": "StructProperty",
+                "DummyStruct": {
+                    "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
+                    "StructType": "MorAnyItemRowHandle",
+                    "SerializeNone": true,
+                    "StructGUID": "{00000000-0000-0000-0000-000000000000}",
+                    "SerializationControl": "NoExtension",
+                    "Operation": "None",
+                    "Name": "UnlockRequiredItems",
+                    "ArrayIndex": 0,
+                    "IsZero": false,
+                    "PropertyTagFlags": "None",
+                    "PropertyTagExtensions": "NoExtension",
+                    "Value": []
+                },
+                "Name": "UnlockRequiredItems",
+                "ArrayIndex": 0,
+                "IsZero": false,
+                "PropertyTagFlags": "None",
+                "PropertyTagExtensions": "NoExtension",
+                "Value": []
+                },
+                {
+                "$type": "UAssetAPI.PropertyTypes.Objects.ArrayPropertyData, UAssetAPI",
+                "ArrayType": "StructProperty",
+                "DummyStruct": {
+                    "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
+                    "StructType": "MorConstructionRowHandle",
+                    "SerializeNone": true,
+                    "StructGUID": "{00000000-0000-0000-0000-000000000000}",
+                    "SerializationControl": "NoExtension",
+                    "Operation": "None",
+                    "Name": "UnlockRequiredConstructions",
+                    "ArrayIndex": 0,
+                    "IsZero": false,
+                    "PropertyTagFlags": "None",
+                    "PropertyTagExtensions": "NoExtension",
+                    "Value": []
+                },
+                "Name": "UnlockRequiredConstructions",
+                "ArrayIndex": 0,
+                "IsZero": false,
+                "PropertyTagFlags": "None",
+                "PropertyTagExtensions": "NoExtension",
+                "Value": []
+                }
+            ]
         },
         {
         "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
@@ -400,48 +400,48 @@
         "PropertyTagExtensions": "NoExtension",
         "Value": [
             {
-            "$type": "UAssetAPI.PropertyTypes.Objects.EnumPropertyData, UAssetAPI",
-            "EnumType": "EMorRecipeUnlockType",
-            "InnerType": "EMorRecipeUnlockType",
-            "Name": "UnlockType",
-            "ArrayIndex": 0,
-            "IsZero": false,
-            "PropertyTagFlags": "None",
-            "PropertyTagExtensions": "NoExtension",
-            "Value": "EMorRecipeUnlockType::DiscoverDependencies"
+                "$type": "UAssetAPI.PropertyTypes.Objects.EnumPropertyData, UAssetAPI",
+                "EnumType": "EMorRecipeUnlockType",
+                "InnerType": "EMorRecipeUnlockType",
+                "Name": "UnlockType",
+                "ArrayIndex": 0,
+                "IsZero": false,
+                "PropertyTagFlags": "None",
+                "PropertyTagExtensions": "NoExtension",
+                "Value": "EMorRecipeUnlockType::DiscoverDependencies"
             },
             {
-            "$type": "UAssetAPI.PropertyTypes.Objects.IntPropertyData, UAssetAPI",
-            "Name": "NumFragments",
-            "ArrayIndex": 0,
-            "IsZero": false,
-            "PropertyTagFlags": "None",
-            "PropertyTagExtensions": "NoExtension",
-            "Value": 1
+                "$type": "UAssetAPI.PropertyTypes.Objects.IntPropertyData, UAssetAPI",
+                "Name": "NumFragments",
+                "ArrayIndex": 0,
+                "IsZero": false,
+                "PropertyTagFlags": "None",
+                "PropertyTagExtensions": "NoExtension",
+                "Value": 1
             },
             {
-            "$type": "UAssetAPI.PropertyTypes.Objects.ArrayPropertyData, UAssetAPI",
-            "ArrayType": "StructProperty",
-            "DummyStruct": {
-                "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
-                "StructType": "MorRecipeFragmentRowHandle",
-                "SerializeNone": true,
-                "StructGUID": "{00000000-0000-0000-0000-000000000000}",
-                "SerializationControl": "NoExtension",
-                "Operation": "None",
+                "$type": "UAssetAPI.PropertyTypes.Objects.ArrayPropertyData, UAssetAPI",
+                "ArrayType": "StructProperty",
+                "DummyStruct": {
+                    "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
+                    "StructType": "MorRecipeFragmentRowHandle",
+                    "SerializeNone": true,
+                    "StructGUID": "{00000000-0000-0000-0000-000000000000}",
+                    "SerializationControl": "NoExtension",
+                    "Operation": "None",
+                    "Name": "UnlockRequiredFragments",
+                    "ArrayIndex": 0,
+                    "IsZero": false,
+                    "PropertyTagFlags": "None",
+                    "PropertyTagExtensions": "NoExtension",
+                    "Value": []
+                },
                 "Name": "UnlockRequiredFragments",
                 "ArrayIndex": 0,
                 "IsZero": false,
                 "PropertyTagFlags": "None",
                 "PropertyTagExtensions": "NoExtension",
                 "Value": []
-            },
-            "Name": "UnlockRequiredFragments",
-            "ArrayIndex": 0,
-            "IsZero": false,
-            "PropertyTagFlags": "None",
-            "PropertyTagExtensions": "NoExtension",
-            "Value": []
             },
             {
             "$type": "UAssetAPI.PropertyTypes.Objects.ArrayPropertyData, UAssetAPI",
@@ -479,42 +479,42 @@
             ]
             },
             {
-            "$type": "UAssetAPI.PropertyTypes.Objects.ArrayPropertyData, UAssetAPI",
-            "ArrayType": "StructProperty",
-            "DummyStruct": {
-                "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
-                "StructType": "MorConstructionRowHandle",
-                "SerializeNone": true,
-                "StructGUID": "{00000000-0000-0000-0000-000000000000}",
-                "SerializationControl": "NoExtension",
-                "Operation": "None",
+                "$type": "UAssetAPI.PropertyTypes.Objects.ArrayPropertyData, UAssetAPI",
+                "ArrayType": "StructProperty",
+                "DummyStruct": {
+                    "$type": "UAssetAPI.PropertyTypes.Structs.StructPropertyData, UAssetAPI",
+                    "StructType": "MorConstructionRowHandle",
+                    "SerializeNone": true,
+                    "StructGUID": "{00000000-0000-0000-0000-000000000000}",
+                    "SerializationControl": "NoExtension",
+                    "Operation": "None",
+                    "Name": "UnlockRequiredConstructions",
+                    "ArrayIndex": 0,
+                    "IsZero": false,
+                    "PropertyTagFlags": "None",
+                    "PropertyTagExtensions": "NoExtension",
+                    "Value": []
+                },
                 "Name": "UnlockRequiredConstructions",
                 "ArrayIndex": 0,
                 "IsZero": false,
                 "PropertyTagFlags": "None",
                 "PropertyTagExtensions": "NoExtension",
                 "Value": []
-            },
-            "Name": "UnlockRequiredConstructions",
-            "ArrayIndex": 0,
-            "IsZero": false,
-            "PropertyTagFlags": "None",
-            "PropertyTagExtensions": "NoExtension",
-            "Value": []
             }
         ]
         },
         {
-        "$type": "UAssetAPI.PropertyTypes.Objects.EnumPropertyData, UAssetAPI",
-        "EnumType": "ERowEnabledState",
-        "InnerType": "ERowEnabledState",
-        "Name": "EnabledState",
-        "ArrayIndex": 0,
-        "IsZero": false,
-        "PropertyTagFlags": "None",
-        "PropertyTagExtensions": "NoExtension",
-        "Value": "ERowEnabledState::Live"
+            "$type": "UAssetAPI.PropertyTypes.Objects.EnumPropertyData, UAssetAPI",
+            "EnumType": "ERowEnabledState",
+            "InnerType": "ERowEnabledState",
+            "Name": "EnabledState",
+            "ArrayIndex": 0,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "ERowEnabledState::Live"
         }
     ]
-    }
+}
 ```
