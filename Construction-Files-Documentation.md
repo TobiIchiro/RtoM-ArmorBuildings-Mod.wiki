@@ -15,12 +15,12 @@ Example:<br/>
 # Add Custom Recipe
 ## Existing Blueprint
 ### FModel
-1. Open FModel and go to Directory->Selector
+1. Open FModel and go to `Directory->Selector`
 2. Add Undetected Game, click in the ![alt text](image-1.png) button, and look for the games instalation folter folder, then click the ![alt text](image-2.png)
 ![alt text](image.png)
 3. Change detected game to Return To Moria
 4. FModel will restart
-5. Double-click on Moria-WindowsNoEditor.utoc
+5. Double-click on `Moria-WindowsNoEditor.utoc`
 6. Go Inside Moria/Content
 ### Looking for meshes
 There are different places to look for meshes, but the two most important are
@@ -29,12 +29,12 @@ Moria/Content/Art/Assets/Kits
 Moria/Content/Environments
 ```
 Each directory has more directories inside them. So you need to search inside them to look for what you are looking for. Double click on mesh will open the 3D Viewer.
-If you want to save your mesh name right-click on your mesh package Copy->Package Name without extension
+If you want to save your mesh name right-click on your mesh package `Copy->Package Name without extension`
 ![alt text](image-5.png)
 ### Looking for blueprints
 > [!IMPORTANT]
 > If you havent save everything as `.json` using `FModel` do it.
-> You can view/change your output directory in Settings->General->Output directory<br/>
+> You can view/change your output directory in `Settings->General->Output directory`<br/>
 >![alt text](image-4.png)<br/>
 > In folders right-click on Moria/Content and click on save `Folder's Packages Properties (.json)`. It'll take a while<br/>
 >![alt text](image-3.png)
