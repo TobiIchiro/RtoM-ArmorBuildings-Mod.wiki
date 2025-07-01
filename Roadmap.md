@@ -19,7 +19,7 @@
         - [x] Add Name and description
         - [x] Add Construction instance
         - [x] Add Construction recipe
-            - [ ] Modify Construction Recipe to be consistent with the object
+            - [x] Modify Construction Recipe to be consistent with the object
         - [ ] Add Custom Icon
     - [ ] Add Bird's nest
         - [ ] Add Name and description
@@ -75,6 +75,14 @@
 - [ ] Add Decoration
     - [ ] Moria/Content/Environments/Models/Furnishings/Meshes/SM_Deco_BearSculpt_A (only if not added in Beorn DLC)
     - [ ] Moria/Content/LevelDesign/Architecture/Suburbs/BP_Suburb_Stairs_Trim_Pillar_C_Breakable
-- [ ] Add Ceilings
+    - [ ] Moria/Content/LevelDesign/Deco/Urban/Armory/BP_DM_Armory_WallDisplay_Breakable_Player
+- [x] Add Ceilings
     - [x] Moria/Content/LevelDesign/Architecture/Suburbs/BP_Suburbs_Ceiling_3x3m_Center_A
     - [x] Moria/Content/LevelDesign/Architecture/Suburbs/BP_Suburbs_Ceiling_3x3m_Corner_A
+- [ ] Add Constructions
+    - [ ] Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Suburbs_WallThin_050x300x300_Arch_A_Trim_A
+    - [ ] Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Suburbs_Archway_050x300x300_B
+    - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Wall_Thin_Arch_B
+    - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Wall_Thin_Arch_C
+    - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Wall_Thin_Arch_Half_B
+    - [ ]
