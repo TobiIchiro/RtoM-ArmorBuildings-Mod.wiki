@@ -29,6 +29,8 @@ Moria/Content/Art/Assets/Kits
 Moria/Content/Environments
 ```
 Each directory has more directories inside them. So you need to search inside them to look for what you are looking for. Double click on mesh will open the 3D Viewer.
+If you want to save your mesh name right-click on your mesh package Copy->Package Name without extension
+![alt text](image-5.png)
 ### Looking for blueprints
 > [!IMPORTANT]
 > If you havent save everything as `.json` using `FModel` do it.
@@ -36,4 +38,17 @@ Each directory has more directories inside them. So you need to search inside th
 >![alt text](image-4.png)<br/>
 > In folders right-click on Moria/Content and click on save `Folder's Packages Properties (.json)`. It'll take a while<br/>
 >![alt text](image-3.png)
-1. After exporting everything, open the 
+1. After exporting everything, open the output directory with Visual Sturio Code, using the search sidebar option look for your mesh.
+> [!TIP]
+> Look for files that start with `BP_` and avoid Blueprint files located inside `Moria/Content/Environments/Models/Architecture/Blocks` because these items can't be deconstructed if placed.
+![alt text](image-6.png)
+2. You will need these two stings:
+```
+[PathToBlueprint]/[BlueprintName]
+[PathToBlueprint]/[BlueprintName].[BlueprintName]_C
+```
+Example:
+```
+/Game/LevelDesign/Architecture/Suburbs/BP_Column_1x1m_A_Base_Player
+/Game/LevelDesign/Architecture/Suburbs/BP_Column_1x1m_A_Base_Player.BP_Column_1x1m_A_Base_Player_C
+```
