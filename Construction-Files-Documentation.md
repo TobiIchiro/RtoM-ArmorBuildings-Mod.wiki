@@ -31,7 +31,9 @@ Moria/Content/Environments
 Each directory has more directories inside them. So you need to search inside them to look for what you are looking for. Double click on mesh will open the 3D Viewer.
 ### Looking for blueprints
 > [!IMPORTANT]
-> If you havent save everything as `.json` using `FModel` do it. 
+> If you havent save everything as `.json` using `FModel` do it.
+> You can view/change your output directory in Settings->General->Output directory
+>![alt text](image-4.png)
 > In folders right-click on Moria/Content and click on save `Folder's Packages Properties (.json)`. It'll take a while 
-    ![alt text](image-3.png)
+>![alt text](image-3.png)
 1. After exporting everything, open the 
