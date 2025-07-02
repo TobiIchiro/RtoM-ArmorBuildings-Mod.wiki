@@ -85,4 +85,5 @@
     - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Wall_Thin_Arch_B
     - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Wall_Thin_Arch_C
     - [ ] Moria/Content/Art/Assets/Kits/Architecture/Suburbs/Suburbs_Wall_Thin_Arch_Half_B
-    - [ ]
+    - [ ] Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Suburbs_Archway_050x300x300_B
+    - [ ] Moria/Content/Environments/Models/Architecture/Meshes/SM_AR_Suburbs_WallThin_050x300x300_Arch_A_Trim_A
