@@ -52,3 +52,38 @@ Example:
 /Game/LevelDesign/Architecture/Suburbs/BP_Column_1x1m_A_Base_Player
 /Game/LevelDesign/Architecture/Suburbs/BP_Column_1x1m_A_Base_Player.BP_Column_1x1m_A_Base_Player_C
 ```
+
+### Adding New Icons
+1. Create `utoc`, `ucas`, `pak` files using Unreal Engine
+2. In DT_Constructions.json add needed `NameMaps`
+3. Add new entry for `Package` in Imports and modify `ObjectName`
+```json
+{
+    "$type": "UAssetAPI.Import, UAssetAPI",
+    "ObjectName": "",
+    "OuterIndex": 0,
+    "ClassPackage": "/Script/CoreUObject",
+    "ClassName": "Package",
+    "PackageName": null,
+    "bImportOptional": false
+}
+```
+4. Add new entry for `Texture2D` in Imports modify `ObjectName` and `OuterIndex` to match your package position 
+```json
+{
+    "$type": "UAssetAPI.Import, UAssetAPI",
+    "ObjectName": "",
+    "OuterIndex": ,
+    "ClassPackage": "/Script/Engine",
+    "ClassName": "Texture2D",
+    "PackageName": null,
+    "bImportOptional": false
+}
+```
+5. Look for `SerializationBeforeCreateDependencies` and add your `Texture2D` position at the botom
+> Example: -1007
+
+> [!IMPORTANT]
+> Add them at the end of import section, first add `Package`, then `Texture2D`
+> If you add this way you will have `OuterIndex` for your package starting in `-1006` for Game Version `1.5.2`
+> So, every Package should be `-1006 + 2 * i` where i is the number of new icons added starting in 0
