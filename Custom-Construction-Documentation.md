@@ -5,13 +5,13 @@
 ## Wood & Stone
 <table>
   <tr>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/TobiPack/Icons/T_UI_BuildIconTobiPack_Ceiling_Center.png" alt="Floor_Wood"><br>
       <strong>Stone Wall</strong><br>
       <br>
     </td>
-    <td align="center" width="200">
-      <img src="/../../../../github/docs/blob/main/assets/images/electrocat.png" alt="ThickDarkWoodFloor_A"><br>
+    <td align="center" width="256">
+      <img src="/../../../../TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/TobiPack/Icons/T_UI_BuildIconTobiPack_Ceiling_Center.png" alt="ThickDarkWoodFloor_A"><br>
       <strong>Wooden Wall</strong><br>
       <br>
     </td>
@@ -21,12 +21,12 @@
 ### Floors
 <table>
   <tr>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="" alt="Wall Image"><br>
       <strong>Stone Wall</strong><br>
       <br>
     </td>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="" alt="Wall Image"><br>
       <strong>Wooden Wall</strong><br>
     </td>
@@ -36,12 +36,12 @@
 ### Scaffolding
 <table>
   <tr>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="" alt="Wall Image"><br>
       <strong>Stone Wall</strong><br>
       <br>
     </td>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="" alt="Wall Image"><br>
       <strong>Wooden Wall</strong><br>
     </td>
@@ -52,12 +52,12 @@
 ### Floors
 <table>
   <tr>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="" alt="Wall Image"><br>
       <strong>Stone Wall</strong><br>
       <br>
     </td>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="" alt="Wall Image"><br>
       <strong>Wooden Wall</strong><br>
     </td>
@@ -67,12 +67,12 @@
 ### Walls
 <table>
   <tr>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="" alt="Wall Image"><br>
       <strong>Stone Wall</strong><br>
       <br>
     </td>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="" alt="Wall Image"><br>
       <strong>Wooden Wall</strong><br>
     </td>
@@ -82,12 +82,12 @@
 ### Stairs
 <table>
   <tr>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="" alt="Wall Image"><br>
       <strong>Stone Wall</strong><br>
       <br>
     </td>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="" alt="Wall Image"><br>
       <strong>Wooden Wall</strong><br>
     </td>
@@ -97,12 +97,12 @@
 ### Columns
 <table>
   <tr>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="" alt="Wall Image"><br>
       <strong>Stone Wall</strong><br>
       <br>
     </td>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="" alt="Wall Image"><br>
       <strong>Wooden Wall</strong><br>
     </td>
@@ -112,12 +112,12 @@
 ### Arched Ceilings
 <table>
   <tr>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="" alt="Wall Image"><br>
       <strong>Stone Wall</strong><br>
       <br>
     </td>
-    <td align="center" width="200">
+    <td align="center" width="256">
       <img src="" alt="Wall Image"><br>
       <strong>Wooden Wall</strong><br>
     </td>
