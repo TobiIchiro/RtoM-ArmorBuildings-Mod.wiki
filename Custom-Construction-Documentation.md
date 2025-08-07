@@ -6,7 +6,7 @@
 <table>
   <tr>
     <td align="center" width="200">
-      <img src="/../modified-json/Moria/Content/Mods/TobiPack/Icons/T_UI_BuildIcon_TobiPack_.png" alt="Floor_Wood"><br>
+      <img src="/../../../../github/docs/blob/main/assets/images/electrocat.png" alt="Floor_Wood"><br>
       <strong>Stone Wall</strong><br>
       <br>
     </td>
