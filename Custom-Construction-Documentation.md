@@ -48,7 +48,7 @@
 <table>
   <tr>
     <td align="center" width="256">
-      <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/ZetaPack/T_UI_ZetaPack_WhiteGraniteFloor_A" alt="Wall Image"><br>
+      <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/ZetaPack/Icons/T_UI_ZetaPack_WhiteGraniteFloor_A.png" alt="Wall Image"><br>
       <strong>White Granite Floor</strong><br>
       x9 Ihraz Granite
     </td>
@@ -68,19 +68,19 @@
       <strong>Wood Crown</strong><br>
     </td>
     <td align="center" width="256">
-      <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/ZetaPack/T_UI_ZetaPack_WhiteGraniteWall_A.png" alt="Wall Image"><br>
+      <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/ZetaPack/Icons/T_UI_BuildIcon_ZetaPack_WhiteGraniteWall_A.png" alt="Wall Image"><br>
       <strong>White Granite Wall</strong><br>
     </td>
     <td align="center" width="256">
-      <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/ZetaPack/T_UI_ZetaPack_WhiteGraniteWindow_A.png" alt="Wall Image"><br>
+      <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/ZetaPack/Icons/T_UI_BuildIcon_ZetaPack_WhiteGraniteWindow_A.png" alt="Wall Image"><br>
       <strong>White Granite Window</strong><br>
     </td>
     <td align="center" width="256">
-      <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/ZetaPack/ZetaPack_WhiteGraniteBarrier_A.png" alt="Wall Image"><br>
+      <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/ZetaPack/Icons/T_UI_BuildIcon_ZetaPack_WhiteGraniteBarrier_A.png" alt="Wall Image"><br>
       <strong>White Granite Barrier</strong><br>
     </td>
     <td align="center" width="256">
-      <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/ZetaPack/ZetaPack_WhiteGraniteTrimedBarrier_A.png" alt="Wall Image"><br>
+      <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/ZetaPack/Icons/T_UI_BuildIcon_ZetaPack_WhiteGraniteTrimedBarrier_A.png" alt="Wall Image"><br>
       <strong>White Granite Trimed Barrier</strong><br>
     </td>
     <td align="center" width="256">
@@ -112,7 +112,7 @@
       <strong>Column Trim Base</strong><br>
     </td>
     <td align="center" width="256">
-      <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods" alt="Wall Image"><br>
+      <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/ZetaPack/Icons/T_UI_BuildIcon_ZetaPack_WhiteGraniteDoor_A.png" alt="Wall Image"><br>
       <strong>White Granite Door</strong><br>
     </td>
   </tr>
