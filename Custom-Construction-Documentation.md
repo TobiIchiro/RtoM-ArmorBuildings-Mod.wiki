@@ -6,7 +6,7 @@
 <table>
   <tr>
     <td align="center" width="200">
-      <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/blob/main/modified-json/Moria/Content/Mods/TobiPack/Icons/T_UI_BuildIconTobiPack_Ceiling_Center.png" alt="Floor_Wood"><br>
+      <img src="https://raw.githubusercontent.com/TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/TobiPack/Icons/T_UI_BuildIconTobiPack_Ceiling_Center.png" alt="Floor_Wood"><br>
       <strong>Stone Wall</strong><br>
       <br>
     </td>
