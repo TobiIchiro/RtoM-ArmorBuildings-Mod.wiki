@@ -11,7 +11,7 @@
       <br>
     </td>
     <td align="center" width="256">
-      <img src="/../../../../TobiIchiro/RtoM-ArmorBuildings-Mod/main/modified-json/Moria/Content/Mods/TobiPack/Icons/T_UI_BuildIconTobiPack_Ceiling_Center.png" alt="ThickDarkWoodFloor_A"><br>
+      <img src="/../../../../TobiIchiro/RtoM-ArmorBuildings-Mod/blob/main/modified-json/Moria/Content/Mods/TobiPack/Icons/T_UI_BuildIconTobiPack_Ceiling_Center.png" alt="ThickDarkWoodFloor_A"><br>
       <strong>Wooden Wall</strong><br>
       <br>
     </td>
